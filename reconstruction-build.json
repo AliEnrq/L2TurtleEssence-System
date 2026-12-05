@@ -1,0 +1,113 @@
+[
+  {
+    "module": "Core.dll",
+    "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Core.dll",
+    "size": 4329472,
+    "sha256": "967b4dbaff5ba6a5820b3b5ea1716aaa38d2a04a8165902a6e3886ad4e469e5f",
+    "cold_capture": true,
+    "crt_rva": 319340,
+    "preferred_base": 268435456,
+    "capture_base": 2006974464,
+    "imports": 177,
+    "relocations": 42396,
+    "tls_restored": false,
+    "original_image_end": 4329472,
+    "native_exports": 3315,
+    "sections": [
+      ".text",
+      ".rdata",
+      ".data",
+      ".rdata1",
+      ".rsrc",
+      ".reloc"
+    ],
+    "parser_notes": [
+      "Byte 0x00 makes up 64.8252% of the file's contents. This may indicate truncation / malformation."
+    ],
+    "crt_entry_captured": true,
+    "load_test_passed": true
+  },
+  {
+    "module": "Engine.dll",
+    "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Engine.dll",
+    "size": 39649280,
+    "sha256": "d125575dcf91c6f6d0cc35b1252ab4f794c25d1ccaa75c1d0fbf5f998e7bfa28",
+    "cold_capture": true,
+    "crt_rva": 5725181,
+    "preferred_base": 268435456,
+    "capture_base": 163774464,
+    "imports": 1500,
+    "relocations": 604550,
+    "tls_restored": true,
+    "original_image_end": 39649280,
+    "native_exports": 13809,
+    "sections": [
+      ".text",
+      ".rdata",
+      ".data",
+      ".rdata1",
+      ".tls",
+      ".rsrc",
+      ".reloc"
+    ],
+    "parser_notes": [
+      "Byte 0x00 makes up 60.3175% of the file's contents. This may indicate truncation / malformation."
+    ],
+    "crt_entry_captured": true,
+    "load_test_passed": true
+  },
+  {
+    "module": "NWindow.dll",
+    "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\NWindow.dll",
+    "size": 25260032,
+    "sha256": "6f603fae79396c97b5f7fa769da4101ca7c95c580153160e206fb4b301c86abd",
+    "cold_capture": true,
+    "crt_rva": 7457188,
+    "preferred_base": 268435456,
+    "capture_base": 2024603648,
+    "imports": 2411,
+    "relocations": 592837,
+    "tls_restored": true,
+    "original_image_end": 25260032,
+    "native_exports": 8280,
+    "sections": [
+      ".text",
+      ".rdata",
+      ".data",
+      ".rdata1",
+      ".tls",
+      ".rsrc",
+      ".reloc"
+    ],
+    "parser_notes": [],
+    "crt_entry_captured": true,
+    "load_test_passed": true
+  },
+  {
+    "module": "l2.bin",
+    "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\l2.bin",
+    "size": 1732608,
+    "sha256": "472582ffbd56dbeb34d387708cb5ac7d66cf0149ae784056fe76b8e52b47ce2e",
+    "cold_capture": true,
+    "crt_rva": 48821,
+    "preferred_base": 4194304,
+    "capture_base": 10682368,
+    "imports": 595,
+    "relocations": 9285,
+    "tls_restored": true,
+    "original_image_end": 1732608,
+    "native_exports": 1,
+    "sections": [
+      ".text",
+      ".rdata",
+      ".data",
+      ".tls",
+      ".rdata1",
+      ".rsrc",
+      ".reloc"
+    ],
+    "parser_notes": [],
+    "crt_entry_captured": true,
+    "load_test_passed": true
+  }
+]

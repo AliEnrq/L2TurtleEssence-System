@@ -1,0 +1,16 @@
+/_backup*/
+/Option.ini
+/Running.ini
+/User.ini
+/WindowsInfo.ini
+/local-login-repair.json
+/libcef.dll
+
+*.dmp
+*.log
+*.lck
+*.pid
+*.tmp
+*.bak
+.env
+.env.*

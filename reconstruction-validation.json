@@ -1,0 +1,893 @@
+{
+  "started_utc": "2026-12-03T02:56:21.320871+00:00",
+  "directory": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched",
+  "dll_tests": [
+    {
+      "module": "Core.dll",
+      "return_code": 0,
+      "stdout": "Loading test module: C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Core.dll\nLoadLibraryEx succeeded: 0x77bd0000\nFreeLibrary: True\n",
+      "stderr": "",
+      "passed": true,
+      "sha256": "967b4dbaff5ba6a5820b3b5ea1716aaa38d2a04a8165902a6e3886ad4e469e5f"
+    },
+    {
+      "module": "Engine.dll",
+      "return_code": 0,
+      "stdout": "Loading test module: C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Engine.dll\nLoadLibraryEx succeeded: 0x79220000\nFreeLibrary: True\n",
+      "stderr": "",
+      "passed": true,
+      "sha256": "d125575dcf91c6f6d0cc35b1252ab4f794c25d1ccaa75c1d0fbf5f998e7bfa28"
+    },
+    {
+      "module": "NWindow.dll",
+      "return_code": 0,
+      "stdout": "Loading test module: C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\NWindow.dll\nLoadLibraryEx succeeded: 0x78ad0000\nFreeLibrary: True\n",
+      "stderr": "",
+      "passed": true,
+      "sha256": "6f603fae79396c97b5f7fa769da4101ca7c95c580153160e206fb4b301c86abd"
+    }
+  ],
+  "executable_test": {
+    "pid": 5680,
+    "executable": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\l2.exe",
+    "compatibility": "RunAsInvoker",
+    "loaded_modules": [
+      {
+        "name": "l2.exe",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\l2.exe",
+        "base": 12779520
+      },
+      {
+        "name": "ntdll.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+        "base": 2001076224
+      },
+      {
+        "name": "KERNEL32.DLL",
+        "path": "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+        "base": 1969487872
+      },
+      {
+        "name": "KERNELBASE.dll",
+        "path": "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+        "base": 1980366848
+      },
+      {
+        "name": "apphelp.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\apphelp.dll",
+        "base": 1531969536
+      },
+      {
+        "name": "COMDLG32.dll",
+        "path": "C:\\WINDOWS\\System32\\COMDLG32.dll",
+        "base": 1999044608
+      },
+      {
+        "name": "msvcp_win.dll",
+        "path": "C:\\WINDOWS\\System32\\msvcp_win.dll",
+        "base": 1996947456
+      },
+      {
+        "name": "ucrtbase.dll",
+        "path": "C:\\WINDOWS\\System32\\ucrtbase.dll",
+        "base": 1999831040
+      },
+      {
+        "name": "combase.dll",
+        "path": "C:\\WINDOWS\\System32\\combase.dll",
+        "base": 1961820160
+      },
+      {
+        "name": "RPCRT4.dll",
+        "path": "C:\\WINDOWS\\System32\\RPCRT4.dll",
+        "base": 1968635904
+      },
+      {
+        "name": "shcore.dll",
+        "path": "C:\\WINDOWS\\System32\\shcore.dll",
+        "base": 1985544192
+      },
+      {
+        "name": "USER32.dll",
+        "path": "C:\\WINDOWS\\System32\\USER32.dll",
+        "base": 1986920448
+      },
+      {
+        "name": "win32u.dll",
+        "path": "C:\\WINDOWS\\System32\\win32u.dll",
+        "base": 1966014464
+      },
+      {
+        "name": "GDI32.dll",
+        "path": "C:\\WINDOWS\\System32\\GDI32.dll",
+        "base": 1966211072
+      },
+      {
+        "name": "gdi32full.dll",
+        "path": "C:\\WINDOWS\\System32\\gdi32full.dll",
+        "base": 1983447040
+      },
+      {
+        "name": "SHLWAPI.dll",
+        "path": "C:\\WINDOWS\\System32\\SHLWAPI.dll",
+        "base": 1972305920
+      },
+      {
+        "name": "SHELL32.dll",
+        "path": "C:\\WINDOWS\\System32\\SHELL32.dll",
+        "base": 1972961280
+      },
+      {
+        "name": "COMCTL32.dll",
+        "path": "C:\\WINDOWS\\WinSxS\\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.26100.8521_none_cf9e08b68ea73d80\\COMCTL32.dll",
+        "base": 1872822272
+      },
+      {
+        "name": "ole32.dll",
+        "path": "C:\\WINDOWS\\System32\\ole32.dll",
+        "base": 1964572672
+      },
+      {
+        "name": "ADVAPI32.dll",
+        "path": "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+        "base": 1968046080
+      },
+      {
+        "name": "WSOCK32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WSOCK32.dll",
+        "base": 1530265600
+      },
+      {
+        "name": "msvcrt.dll",
+        "path": "C:\\WINDOWS\\System32\\msvcrt.dll",
+        "base": 1997668352
+      },
+      {
+        "name": "PSAPI.DLL",
+        "path": "C:\\WINDOWS\\System32\\PSAPI.DLL",
+        "base": 1972895744
+      },
+      {
+        "name": "d3d9.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\d3d9.dll",
+        "base": 1743257600
+      },
+      {
+        "name": "sechost.dll",
+        "path": "C:\\WINDOWS\\System32\\sechost.dll",
+        "base": 1971716096
+      },
+      {
+        "name": "WS2_32.dll",
+        "path": "C:\\WINDOWS\\System32\\WS2_32.dll",
+        "base": 1986461696
+      },
+      {
+        "name": "DDRAW.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DDRAW.dll",
+        "base": 1522925568
+      },
+      {
+        "name": "DSETUP.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\DSETUP.dll",
+        "base": 4194304
+      },
+      {
+        "name": "Core.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Core.dll",
+        "base": 2008875008
+      },
+      {
+        "name": "Engine.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Engine.dll",
+        "base": 2032271360
+      },
+      {
+        "name": "steam_api.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\steam_api.dll",
+        "base": 1372192768
+      },
+      {
+        "name": "Window.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Window.dll",
+        "base": 285212672
+      },
+      {
+        "name": "dxgi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\dxgi.dll",
+        "base": 1700986880
+      },
+      {
+        "name": "SETUPAPI.dll",
+        "path": "C:\\WINDOWS\\System32\\SETUPAPI.dll",
+        "base": 1990197248
+      },
+      {
+        "name": "DCIMAN32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DCIMAN32.dll",
+        "base": 1526857728
+      },
+      {
+        "name": "dwmapi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\dwmapi.dll",
+        "base": 1867120640
+      },
+      {
+        "name": "OLEAUT32.dll",
+        "path": "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+        "base": 1989017600
+      },
+      {
+        "name": "VERSION.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+        "base": 1957953536
+      },
+      {
+        "name": "WINMM.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WINMM.dll",
+        "base": 1960706048
+      },
+      {
+        "name": "WININET.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WININET.dll",
+        "base": 1952907264
+      },
+      {
+        "name": "powrprof.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\powrprof.dll",
+        "base": 1960968192
+      },
+      {
+        "name": "IPHLPAPI.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL",
+        "base": 1955201024
+      },
+      {
+        "name": "MSIMG32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\MSIMG32.dll",
+        "base": 1893138432
+      },
+      {
+        "name": "dbghelp.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\dbghelp.dll",
+        "base": 2007498752
+      },
+      {
+        "name": "vorbisfile.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\vorbisfile.dll",
+        "base": 268435456
+      },
+      {
+        "name": "VCOMP140.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\VCOMP140.DLL",
+        "base": 2007302144
+      },
+      {
+        "name": "NETAPI32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\NETAPI32.dll",
+        "base": 1948516352
+      },
+      {
+        "name": "ncplatformsdk-cpp.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\ncplatformsdk-cpp.dll",
+        "base": 2074476544
+      },
+      {
+        "name": "urlmon.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\urlmon.dll",
+        "base": 1741553664
+      },
+      {
+        "name": "game_presence-32-vc_v140-MT.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\game_presence-32-vc_v140-MT.dll",
+        "base": 1372061696
+      },
+      {
+        "name": "CRYPT32.dll",
+        "path": "C:\\WINDOWS\\System32\\CRYPT32.dll",
+        "base": 1966866432
+      },
+      {
+        "name": "dxcore.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\dxcore.dll",
+        "base": 1862991872
+      },
+      {
+        "name": "WLDAP32.dll",
+        "path": "C:\\WINDOWS\\System32\\WLDAP32.dll",
+        "base": 1994850304
+      },
+      {
+        "name": "windows.storage.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll",
+        "base": 1932460032
+      },
+      {
+        "name": "iertutil.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\iertutil.dll",
+        "base": 1739128832
+      },
+      {
+        "name": "NcDevice.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\NcDevice.dll",
+        "base": 2006843392
+      },
+      {
+        "name": "SQLiteCpp.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\SQLiteCpp.dll",
+        "base": 1342177280
+      },
+      {
+        "name": "WebView2Loader.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\WebView2Loader.dll",
+        "base": 2006646784
+      },
+      {
+        "name": "cfgmgr32.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\cfgmgr32.DLL",
+        "base": 1911881728
+      },
+      {
+        "name": "MSVCP140.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll",
+        "base": 1872101376
+      },
+      {
+        "name": "WTSAPI32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WTSAPI32.dll",
+        "base": 1961361408
+      },
+      {
+        "name": "bcrypt.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\bcrypt.dll",
+        "base": 1940520960
+      },
+      {
+        "name": "VCRUNTIME140.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\VCRUNTIME140.dll",
+        "base": 2006515712
+      },
+      {
+        "name": "srvcli.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\srvcli.dll",
+        "base": 1930559488
+      },
+      {
+        "name": "netutils.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\netutils.dll",
+        "base": 1940193280
+      },
+      {
+        "name": "sqlite3.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\sqlite3.dll",
+        "base": 2005663744
+      },
+      {
+        "name": "SspiCli.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\SspiCli.dll",
+        "base": 1958019072
+      },
+      {
+        "name": "ogg.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\ogg.dll",
+        "base": 22478848
+      },
+      {
+        "name": "vorbis.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\vorbis.dll",
+        "base": 22544384
+      },
+      {
+        "name": "IMM32.DLL",
+        "path": "C:\\WINDOWS\\System32\\IMM32.DLL",
+        "base": 1972699136
+      },
+      {
+        "name": "UMPDC.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll",
+        "base": 1946550272
+      },
+      {
+        "name": "kernel.appcore.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll",
+        "base": 1930756096
+      },
+      {
+        "name": "bcryptPrimitives.dll",
+        "path": "C:\\WINDOWS\\System32\\bcryptPrimitives.dll",
+        "base": 1998520320
+      },
+      {
+        "name": "uxtheme.dll",
+        "path": "C:\\WINDOWS\\system32\\uxtheme.dll",
+        "base": 1882128384
+      },
+      {
+        "name": "wkscli.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\wkscli.dll",
+        "base": 1940258816
+      },
+      {
+        "name": "cscapi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\cscapi.dll",
+        "base": 1531248640
+      },
+      {
+        "name": "wow64.dll",
+        "path": "C:\\WINDOWS\\System32\\wow64.dll",
+        "base": 140703336235008
+      },
+      {
+        "name": "wow64base.dll",
+        "path": "C:\\WINDOWS\\System32\\wow64base.dll",
+        "base": 140703329812480
+      },
+      {
+        "name": "wow64win.dll",
+        "path": "C:\\WINDOWS\\System32\\wow64win.dll",
+        "base": 140703351177216
+      },
+      {
+        "name": "wow64con.dll",
+        "path": "C:\\WINDOWS\\System32\\wow64con.dll",
+        "base": 140703329681408
+      },
+      {
+        "name": "wow64cpu.dll",
+        "path": "C:\\WINDOWS\\System32\\wow64cpu.dll",
+        "base": 2001010688
+      },
+      {
+        "name": "DEVOBJ.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DEVOBJ.dll",
+        "base": 1901527040
+      },
+      {
+        "name": "WINTRUST.dll",
+        "path": "C:\\WINDOWS\\System32\\WINTRUST.dll",
+        "base": 1985085440
+      },
+      {
+        "name": "MSASN1.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\MSASN1.dll",
+        "base": 1940062208
+      },
+      {
+        "name": "NSI.dll",
+        "path": "C:\\WINDOWS\\System32\\NSI.dll",
+        "base": 1966407680
+      },
+      {
+        "name": "dhcpcsvc.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\dhcpcsvc.DLL",
+        "base": 1914175488
+      },
+      {
+        "name": "NSplash.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\NSplash.dll",
+        "base": 2005270528
+      },
+      {
+        "name": "MSCTF.dll",
+        "path": "C:\\WINDOWS\\System32\\MSCTF.dll",
+        "base": 1970536448
+      },
+      {
+        "name": "AMDXN32.DLL",
+        "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0206168.inf_amd64_1fdbc918cb04eef5\\B026806\\AMDXN32.DLL",
+        "base": 1702166528
+      },
+      {
+        "name": "clbcatq.dll",
+        "path": "C:\\WINDOWS\\System32\\clbcatq.dll",
+        "base": 1979777024
+      },
+      {
+        "name": "textinputframework.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\textinputframework.dll",
+        "base": 1859190784
+      },
+      {
+        "name": "Oleacc.dll",
+        "path": "C:\\WINDOWS\\system32\\Oleacc.dll",
+        "base": 1884356608
+      },
+      {
+        "name": "amdihk32.dll",
+        "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0206168.inf_amd64_1fdbc918cb04eef5\\B026806\\amdihk32.dll",
+        "base": 1700724736
+      },
+      {
+        "name": "directxdatabasehelper.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\directxdatabasehelper.dll",
+        "base": 1700331520
+      },
+      {
+        "name": "RICHED32.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\RICHED32.DLL",
+        "base": 1520173056
+      },
+      {
+        "name": "RICHED20.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\RICHED20.dll",
+        "base": 1371471872
+      },
+      {
+        "name": "USP10.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\USP10.dll",
+        "base": 1371340800
+      },
+      {
+        "name": "msls31.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\msls31.dll",
+        "base": 1371078656
+      },
+      {
+        "name": "WinDrv.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\WinDrv.DLL",
+        "base": 301989888
+      },
+      {
+        "name": "DINPUT8.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DINPUT8.dll",
+        "base": 1370816512
+      },
+      {
+        "name": "inputhost.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\inputhost.dll",
+        "base": 1369243648
+      },
+      {
+        "name": "CoreMessaging.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll",
+        "base": 1368260608
+      },
+      {
+        "name": "CRYPTBASE.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTBASE.DLL",
+        "base": 1932001280
+      },
+      {
+        "name": "HID.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\HID.DLL",
+        "base": 1957888000
+      },
+      {
+        "name": "ntmarta.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\ntmarta.dll",
+        "base": 1931804672
+      },
+      {
+        "name": "D3DDrv.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\D3DDrv.DLL",
+        "base": 2082144256
+      },
+      {
+        "name": "d3dx9_40.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\d3dx9_40.dll",
+        "base": 276955136
+      },
+      {
+        "name": "atidx9loader32.dll",
+        "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\u0206168.inf_amd64_1fdbc918cb04eef5\\B026806\\atidx9loader32.dll",
+        "base": 1858666496
+      },
+      {
+        "name": "NWindow.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\NWindow.DLL",
+        "base": 303955968
+      },
+      {
+        "name": "MSACM32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\MSACM32.dll",
+        "base": 1350369280
+      },
+      {
+        "name": "awesomium.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\awesomium.dll",
+        "base": 329252864
+      },
+      {
+        "name": "libcef.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\libcef.dll",
+        "base": 350158848
+      },
+      {
+        "name": "WINHTTP.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WINHTTP.dll",
+        "base": 1914568704
+      },
+      {
+        "name": "USERENV.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\USERENV.dll",
+        "base": 1958477824
+      },
+      {
+        "name": "Secur32.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\Secur32.dll",
+        "base": 1862467584
+      },
+      {
+        "name": "UIAutomationCore.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\UIAutomationCore.DLL",
+        "base": 1356267520
+      },
+      {
+        "name": "PROPSYS.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\PROPSYS.dll",
+        "base": 1836384256
+      },
+      {
+        "name": "DWrite.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DWrite.dll",
+        "base": 1756430336
+      },
+      {
+        "name": "dxva2.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\dxva2.dll",
+        "base": 1355022336
+      },
+      {
+        "name": "WINSPOOL.DRV",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WINSPOOL.DRV",
+        "base": 1884749824
+      },
+      {
+        "name": "chrome_elf.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\chrome_elf.dll",
+        "base": 2004221952
+      },
+      {
+        "name": "credui.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\credui.dll",
+        "base": 1354891264
+      },
+      {
+        "name": "CRYPTUI.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTUI.dll",
+        "base": 1354498048
+      },
+      {
+        "name": "wevtapi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\wevtapi.dll",
+        "base": 1354170368
+      },
+      {
+        "name": "ncrypt.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\ncrypt.dll",
+        "base": 1372913664
+      },
+      {
+        "name": "ESENT.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\ESENT.dll",
+        "base": 1350500352
+      },
+      {
+        "name": "SAMCLI.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\SAMCLI.DLL",
+        "base": 1519058944
+      },
+      {
+        "name": "XINPUT9_1_0.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\XINPUT9_1_0.dll",
+        "base": 266993664
+      },
+      {
+        "name": "NTASN1.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\NTASN1.dll",
+        "base": 1372717056
+      },
+      {
+        "name": "ALAudio.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\ALAudio.DLL",
+        "base": 291307520
+      },
+      {
+        "name": "DefOpenAL32.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\DefOpenAL32.dll",
+        "base": 284884992
+      },
+      {
+        "name": "wrap_oal.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\wrap_oal.dll",
+        "base": 294125568
+      },
+      {
+        "name": "dsound.dll",
+        "path": "C:\\WINDOWS\\System32\\dsound.dll",
+        "base": 1348272128
+      },
+      {
+        "name": "ResampleDmo.DLL",
+        "path": "C:\\WINDOWS\\System32\\ResampleDmo.DLL",
+        "base": 1347551232
+      },
+      {
+        "name": "winmmbase.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\winmmbase.dll",
+        "base": 1347354624
+      },
+      {
+        "name": "msdmo.dll",
+        "path": "C:\\WINDOWS\\System32\\msdmo.dll",
+        "base": 1347289088
+      },
+      {
+        "name": "MMDevApi.dll",
+        "path": "C:\\WINDOWS\\System32\\MMDevApi.dll",
+        "base": 1668874240
+      },
+      {
+        "name": "AUDIOSES.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\AUDIOSES.DLL",
+        "base": 1345716224
+      },
+      {
+        "name": "resourcepolicyclient.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\resourcepolicyclient.dll",
+        "base": 1345585152
+      },
+      {
+        "name": "Windows.UI.dll",
+        "path": "C:\\Windows\\System32\\Windows.UI.dll",
+        "base": 1670184960
+      },
+      {
+        "name": "avrt.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\avrt.dll",
+        "base": 1961558016
+      },
+      {
+        "name": "profapi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\profapi.dll",
+        "base": 1931608064
+      },
+      {
+        "name": "CoreUIComponents.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\CoreUIComponents.dll",
+        "base": 1342832640
+      },
+      {
+        "name": "wintypes.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\wintypes.dll",
+        "base": 1890516992
+      },
+      {
+        "name": "Fire.DLL",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\Fire.DLL",
+        "base": 539951104
+      },
+      {
+        "name": "bb.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\bb.dll",
+        "base": 605945856
+      },
+      {
+        "name": "Normaliz.dll",
+        "path": "C:\\WINDOWS\\System32\\Normaliz.dll",
+        "base": 1994784768
+      },
+      {
+        "name": "mswsock.dll",
+        "path": "C:\\WINDOWS\\system32\\mswsock.dll",
+        "base": 1925513216
+      },
+      {
+        "name": "wbemprox.dll",
+        "path": "C:\\WINDOWS\\system32\\wbem\\wbemprox.dll",
+        "base": 1924268032
+      },
+      {
+        "name": "wbemcomn.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\wbemcomn.dll",
+        "base": 1923743744
+      },
+      {
+        "name": "DNSAPI.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DNSAPI.dll",
+        "base": 1946681344
+      },
+      {
+        "name": "DSPARSE.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\DSPARSE.dll",
+        "base": 1945370624
+      },
+      {
+        "name": "YetiLoaderDLL.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\YetiLoaderDLL.dll",
+        "base": 2003697664
+      },
+      {
+        "name": "wbemsvc.dll",
+        "path": "C:\\WINDOWS\\system32\\wbem\\wbemsvc.dll",
+        "base": 1923612672
+      },
+      {
+        "name": "fwpuclnt.dll",
+        "path": "C:\\WINDOWS\\System32\\fwpuclnt.dll",
+        "base": 1948647424
+      },
+      {
+        "name": "imagehlp.dll",
+        "path": "C:\\WINDOWS\\System32\\imagehlp.dll",
+        "base": 1997537280
+      },
+      {
+        "name": "fastprox.dll",
+        "path": "C:\\WINDOWS\\system32\\wbem\\fastprox.dll",
+        "base": 1922695168
+      },
+      {
+        "name": "rasadhlp.dll",
+        "path": "C:\\Windows\\System32\\rasadhlp.dll",
+        "base": 1893203968
+      },
+      {
+        "name": "CRYPTSP.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTSP.dll",
+        "base": 1932328960
+      },
+      {
+        "name": "rsaenh.dll",
+        "path": "C:\\WINDOWS\\system32\\rsaenh.dll",
+        "base": 1932066816
+      },
+      {
+        "name": "amsi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\amsi.dll",
+        "base": 1922564096
+      },
+      {
+        "name": "MpOav.dll",
+        "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26100.4-0\\X86\\MpOav.dll",
+        "base": 1921974272
+      },
+      {
+        "name": "gpapi.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\gpapi.dll",
+        "base": 1930362880
+      },
+      {
+        "name": "cryptnet.dll",
+        "path": "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll",
+        "base": 1930166272
+      },
+      {
+        "name": "WINNSI.DLL",
+        "path": "C:\\WINDOWS\\SYSTEM32\\WINNSI.DLL",
+        "base": 1914503168
+      },
+      {
+        "name": "DiscordHook.dll",
+        "path": "C:\\Users\\ali\\AppData\\Local\\Discord\\app-1.0.9270\\modules\\discord_hook-1\\discord_hook\\dcbb79e1f531ef\\DiscordHook.dll",
+        "base": 807010304
+      },
+      {
+        "name": "D3DCompiler_47.dll",
+        "path": "C:\\Users\\ali\\Documents\\Nueva carpeta\\NA\\G616\\system-patched\\D3DCompiler_47.dll",
+        "base": 866516992
+      }
+    ],
+    "errors": [
+      "(299, 'EnumProcessModulesEx', 'Solo se complet\u00f3 una parte de una solicitud ReadProcessMemory o WriteProcessMemory.')"
+    ],
+    "input_idle_result": 0,
+    "idle_after_seconds": 1.0203088999987813,
+    "windows": [
+      {
+        "title": "Lineage II",
+        "class_name": "l2UnrealWWindowsViewportWindow",
+        "children": []
+      }
+    ],
+    "observed_seconds": 91.97404889999962,
+    "running_at_end": true,
+    "own_rebuilt_modules_loaded": [
+      "l2.exe",
+      "Core.dll",
+      "Engine.dll",
+      "NWindow.DLL"
+    ]
+  },
+  "finished_utc": "2026-12-03T02:57:54.362263+00:00"
+}
